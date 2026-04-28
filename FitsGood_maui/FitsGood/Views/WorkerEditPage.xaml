@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitsGood.Views.WorkerEditPage"
+             Title="Worker Info"
+             BackgroundColor="#0f1a14">
+
+    <ScrollView Padding="20">
+        <VerticalStackLayout Spacing="20">
+
+            <Label Text="Edit Worker"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   TextColor="#d4af37"
+                   Margin="0,10,0,10"/>
+
+            <Frame BackgroundColor="#1c2a22"
+                   CornerRadius="15"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Personal Information"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#4caf50"/>
+
+                    <Entry x:Name="NameEntry"
+                           Placeholder="Full name"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+
+                    <Entry x:Name="AgeEntry"
+                           Placeholder="Age"
+                           Keyboard="Numeric"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+
+                    <Entry x:Name="GenderEntry"
+                           Placeholder="Gender (Male/Female)"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#1c2a22"
+                   CornerRadius="15"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Contact Information"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#4caf50"/>
+
+                    <Entry x:Name="EmailEntry"
+                           Placeholder="Email address"
+                           Keyboard="Email"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+
+                    <Entry x:Name="PhoneEntry"
+                           Placeholder="Phone number"
+                           Keyboard="Telephone"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Frame BackgroundColor="#1c2a22"
+                   CornerRadius="15"
+                   Padding="15"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="10">
+                    <Label Text="Job Information"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="#4caf50"/>
+
+                    <Entry x:Name="TitleEntry"
+                           Placeholder="Position (waiter/cook/cleaner)"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+
+                    <Entry x:Name="ShiftEntry"
+                           Placeholder="Shift (morning/evening)"
+                           BackgroundColor="#26352c"
+                           TextColor="White"
+                           PlaceholderColor="#888"/>
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button x:Name="SaveBtn"
+                    Text="Save Changes"
+                    BackgroundColor="#2e7d32"
+                    TextColor="White"
+                    HeightRequest="50"
+                    CornerRadius="12"
+                    FontAttributes="Bold"
+                    Clicked="OnSaveClicked"
+                    Margin="0,10,0,0"/>
+
+            <Button Text="Cancel"
+                    Clicked="OnCancelClicked"
+                    BackgroundColor="#37474f"
+                    TextColor="White"
+                    HeightRequest="45"
+                    CornerRadius="12"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,37 @@
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitsGood.Views.TableManagementPage"
+             BackgroundColor="#0f1a14">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <Label Text="Choose a table"
+                   TextColor="#d4af37"
+                   FontSize="26"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center"
+                   Margin="0,10"/>
+
+            <Frame BackgroundColor="#1c2a22"
+                   CornerRadius="15"
+                   Padding="15"
+                   HasShadow="True">
+
+                <Grid x:Name="TablesGrid"
+                      ColumnSpacing="20"
+                      RowSpacing="20"/>
+            </Frame>
+
+            <Button Text="Home"
+                    Clicked="OnBackToHomeClicked"
+                    BackgroundColor="#37474f"
+                    TextColor="White"
+                    HeightRequest="50"
+                    CornerRadius="12"
+                    HorizontalOptions="Fill"
+                    Margin="0,10,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

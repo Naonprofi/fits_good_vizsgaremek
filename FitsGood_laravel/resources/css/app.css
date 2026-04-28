@@ -1,0 +1,103 @@
+:root {
+    --sand: #f1da8c;
+    --big-font: 1.5rem;
+    --gap: 1rem;
+}
+
+body {
+    background-color: darkslategrey;
+    margin: 0;
+}
+
+.navbar {
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url("../../public/images/navbar.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 2rem;
+}
+
+.navbar-brand,
+.nav-link,
+.welcome-text {
+    color: whitesmoke;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.welcome-text h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.welcome-text p {
+    font-size: 1.2rem;
+    max-width: 600px;
+}
+
+.right-nav {
+    position: absolute;
+    gap: var(--gap);
+    bottom: 20px;
+    right: 200px;
+    font-size: var(--big-font);
+}
+
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link:focus {
+    color: whitesmoke;
+    text-decoration: underline;
+    transition: 0.5s;
+}
+
+.dropdown-item:hover {
+    color: black;
+    text-decoration: solid underline;
+}
+
+.dropdown-toggle::after {
+    display: none !important;
+}
+
+@media (max-width: 991px) {
+    .navbar {
+        padding: 1rem;
+        min-height: 100vh;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+    }
+
+    .welcome-text h1 {
+        font-size: 2.2rem !important;
+        width: 100%;
+        margin: 0;
+    }
+
+    .welcome-text p {
+        font-size: 1rem !important;
+        max-width: 100%;
+        margin-top: 10px;
+    }
+
+    .right-nav {
+        position: absolute !important;
+        bottom: 20px !important;
+        right: 20px !important;
+        font-size: 1rem !important;
+    }
+    iframe {
+        width: 100% !important;
+        height: 300px !important;
+    }
+}

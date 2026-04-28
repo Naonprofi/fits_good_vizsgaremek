@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitsGood.Views.LoginPage"
+             BackgroundColor="#0f1a14">
+
+    <Grid>
+
+        <VerticalStackLayout VerticalOptions="Center" Padding="25" Spacing="25">
+
+            <Label Text="Fit's Good"
+                   FontSize="34"
+                   FontAttributes="Bold"
+                   TextColor="#4CAF50"
+                   HorizontalOptions="Center"/>
+            <Frame BackgroundColor="#16231c"
+                   CornerRadius="18"
+                   Padding="20"
+                   HasShadow="True">
+
+                <VerticalStackLayout Spacing="18">
+
+                    <Label Text="Welcome back"
+                           FontSize="22"
+                           TextColor="White"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"/>
+
+                    <Entry x:Name="EmailEntry"
+                           Placeholder="E-mail"
+                           PlaceholderColor="#7fa88b"
+                           TextColor="White"
+                           BackgroundColor="#1f3328"
+                           HeightRequest="50"
+                           Margin="0,5,0,0"
+                           Keyboard="Email" />
+
+                    <Entry x:Name="PasswordEntry"
+                           Placeholder="Password"
+                           PlaceholderColor="#7fa88b"
+                           TextColor="White"
+                           BackgroundColor="#1f3328"
+                           HeightRequest="50"
+                           IsPassword="True"
+                           Completed="OnPasswordCompleted"/>
+
+                    <Button x:Name="LoginBtn"
+                            Text="LOGIN"
+                            Clicked="OnLoginClicked"
+                            HeightRequest="55"
+                            CornerRadius="12"
+                            FontAttributes="Bold"
+                            BackgroundColor="#4CAF50"
+                            TextColor="White" />
+
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+
+        <Grid x:Name="LoadingOverlay"
+              BackgroundColor="#80000000"
+              IsVisible="False">
+
+            <ActivityIndicator x:Name="LoadingIndicator"
+                               IsRunning="True"
+                               Color="#4CAF50"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center" />
+        </Grid>
+
+    </Grid>
+</ContentPage>

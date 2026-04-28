@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FitsGood.Views.HomePage"
+             BackgroundColor="#0f1a14">
+
+    <Grid RowDefinitions="Auto,*">
+        <Grid Grid.Row="0" Padding="10">
+            <Button Text="Quit"
+                    Clicked="OnLogoutClicked"
+                    BackgroundColor="#1f3a2d"
+                    TextColor="#A5D6A7"
+                    CornerRadius="15"
+                    HorizontalOptions="End"
+                    Padding="15,5"/>
+        </Grid>
+        <ScrollView Grid.Row="1">
+            <VerticalStackLayout Padding="25" Spacing="25">
+
+                <VerticalStackLayout Spacing="5">
+                    <Label Text="Manage the restaurant" HorizontalOptions="Center"
+FontSize="20"
+TextColor="#A5D6A7"/>
+                </VerticalStackLayout>
+
+                <Grid ColumnDefinitions="*"
+                      RowDefinitions="Auto,Auto,Auto,Auto"
+                      ColumnSpacing="15"
+                      RowSpacing="15">
+                    <Frame Grid.Row="0"
+                           CornerRadius="16"
+                           BackgroundColor="#16231c"
+                           Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label Text="Workers" HorizontalOptions="Center"
+                                   FontSize="18"
+                                   TextColor="White"
+                                   FontAttributes="Bold"/>
+                            <Label Text="Manage staff" HorizontalOptions="Center"
+                                   FontSize="12"
+                                   TextColor="#7fa88b"/>
+
+                            <Button Text="OPEN" 
+                                    Clicked="OnWorkersClicked"
+                                    Margin="620,10,620,0"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="20"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                    <Frame Grid.Row="1"
+                           CornerRadius="16"
+                           BackgroundColor="#16231c"
+                           Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label Text="Customers" HorizontalOptions="Center"
+                                   FontSize="18"
+                                   TextColor="White"
+                                   FontAttributes="Bold"/>
+                            <Label Text="View guests" HorizontalOptions="Center"
+                                   FontSize="12"
+                                   TextColor="#7fa88b"/>
+
+                            <Button Text="OPEN" 
+                                    Clicked="OnCustomersClicked"
+                                    Margin="620,10,620,0"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="20"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                    <Frame Grid.Row="2"
+                           CornerRadius="16"
+                           BackgroundColor="#16231c"
+                           Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label Text="Foods" HorizontalOptions="Center"
+                                   FontSize="18"
+                                   TextColor="White"
+                                   FontAttributes="Bold"/>
+                            <Label Text="Menu" HorizontalOptions="Center"
+                                   FontSize="12"
+                                   TextColor="#7fa88b"/>
+
+                            <Button Text="OPEN" 
+                                    Clicked="OnFoodsClicked"
+                                    Margin="620,10,620,0"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="20"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                    <Frame Grid.Row="3"
+                           CornerRadius="16"
+                           BackgroundColor="#16231c"
+                           Padding="15">
+
+                        <VerticalStackLayout>
+                            <Label Text="Table map" HorizontalOptions="Center"
+                                   FontSize="18"
+                                   TextColor="White"
+                                   FontAttributes="Bold"/>
+                            <Label Text="Live tables" HorizontalOptions="Center"
+                                   FontSize="12"
+                                   TextColor="#7fa88b"/>
+
+                            <Button Text="OPEN" 
+                                    Clicked="OnTableManagementClicked"
+                                    Margin="620,10,620,0"
+                                    BackgroundColor="#4CAF50"
+                                    TextColor="White"
+                                    CornerRadius="20"/>
+                        </VerticalStackLayout>
+                    </Frame>
+
+                </Grid>
+
+            </VerticalStackLayout>
+        </ScrollView>
+
+    </Grid>
+</ContentPage>
